@@ -1,0 +1,15 @@
+Django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+celery[redis]
+redis
+kafka-python
+elasticsearch>=8.0.0
+django-filter
+python-dotenv
+drf-yasg
+reportlab
+pandas
+gunicorn
+Pillow
